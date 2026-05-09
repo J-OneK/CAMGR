@@ -213,14 +213,14 @@ def load_camgr_pipeline(
     generation_max_tokens: int = 512,
 ):
     try:
-        from camgr import FaithfulRAG
+        from camgr import CAMGR
     except ImportError as exc:
         raise ImportError(
             "Failed to import the local CAMGR package. Install dependencies with "
             "`pip install -r requirements.txt` from the CAMGR directory."
         ) from exc
 
-    rag = FaithfulRAG(
+    rag = CAMGR(
         backend_type="openai",
         model_name=model_name,
         similarity_model=similarity_model,

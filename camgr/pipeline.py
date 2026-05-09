@@ -15,8 +15,8 @@ from .modules import (
 )
 from .util import FormatConverter
 
-class FaithfulRAG:
-    """Faithful Retrieval-Augmented Generation pipeline"""
+class CAMGR:
+    """CAMGR retrieval-augmented generation pipeline"""
 
     def __init__(
         self,

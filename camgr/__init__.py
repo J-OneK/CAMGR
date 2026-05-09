@@ -1,3 +1,3 @@
-from .pipeline import FaithfulRAG
+from .pipeline import CAMGR
 
-__all__ = ["FaithfulRAG"]
+__all__ = ["CAMGR"]

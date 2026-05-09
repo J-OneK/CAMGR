@@ -10,7 +10,7 @@ Direct Self-Fact Mining
   -> Context-First Prompting
 ```
 
-It is built from the FaithfulRAG pipeline and keeps ablation switches for the original three-step fact mining, uniform fusion, and optional NLI-based conflict-aware fusion.
+It keeps ablation switches for the original three-step fact mining, uniform fusion, and optional NLI-based conflict-aware fusion.
 
 ## What Is Included
 
