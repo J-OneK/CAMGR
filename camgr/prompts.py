@@ -458,14 +458,14 @@ class PromptGenerator:
     def _generate_qa_prompt_normal_cot_context_first(self, context, question, options=None, facts=None):
         normal_w_facts_prompt = """
         Task Description:
-        Given a question, context, and auxiliary facts, provide the most accurate answer.
-        Priority rule: the Context is the primary source of truth. Facts are only supplementary.
+        Given a question, full context, and selected chunks, provide the most accurate answer.
+        Priority rule: The full Context is the primary source of truth. Selected evidence anchors are supplementary.
 
         Follow the steps:
         1. Analyze the Question carefully.
-        2. Read the Context and identify evidence first.
-        3. Use Facts only when they are consistent with the Context.
-        4. If Facts conflict with Context, trust the Context.
+        2. Read the full Context and identify answer-relevant evidence.
+        3. Use the selected evidence anchors only to focus on relevant parts of the Context.
+        4. If the selected anchors are incomplete or inconsistent with the full Context, trust the full Context.
         5. Please return JSON only: Reason: (reason) Answer: (answer)
 
         Example:
